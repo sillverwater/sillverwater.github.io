@@ -81,7 +81,7 @@ nav_order: 1
 
 <div class="ey-section">
 <h2>교육</h2>
-<div class="ey-item"><div class="ey-date">2026.10 – 2027.04</div><div class="ey-body"><div class="ey-title">NVIDIA AI CAMPUS — AI Robotics 과정</div><div class="ey-sub">(주)한컴이노스트림</div></div></div>
+<div class="ey-item"><div class="ey-date">2026.10 – 2027.04</div><div class="ey-body"><div class="ey-title">NVIDIA AI CAMPUS — AI Robotics 과정</div><div class="ey-sub">(주)한컴이노스트림</div><div class="ey-subitem"><span class="ey-subitem-mark">└</span>NVIDIA Isaac for Accelerated Robotics 수료 <span class="ey-subitem-org">· NVIDIA · 2026.12</span> <span class="ey-links"><a href="{{ '/assets/certs/nvidia-isaac-accelerated-robotics.pdf' | relative_url }}" target="_blank" rel="noopener">수료증</a></span></div></div></div>
 <div class="ey-item"><div class="ey-date">2026.04 – 2026.06</div><div class="ey-body"><div class="ey-title">H-모빌리티 클래스 자율주행 인지 Track</div><div class="ey-sub">현대엔지비</div></div></div>
 <div class="ey-item"><div class="ey-date">2022.09 – 2022.12</div><div class="ey-body"><div class="ey-title">KT AI+X 선도인재양성 프로그램</div><div class="ey-sub">KT · 상명대학교</div></div></div>
 </div>

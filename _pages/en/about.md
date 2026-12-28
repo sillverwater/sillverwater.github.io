@@ -81,7 +81,7 @@ nav_order: 1
 
 <div class="ey-section">
 <h2>Training Courses</h2>
-<div class="ey-item"><div class="ey-date">Oct 2026 – Apr 2027</div><div class="ey-body"><div class="ey-title">NVIDIA AI CAMPUS — AI Robotics Track</div><div class="ey-sub">Hancom Innostream</div></div></div>
+<div class="ey-item"><div class="ey-date">Oct 2026 – Apr 2027</div><div class="ey-body"><div class="ey-title">NVIDIA AI CAMPUS — AI Robotics Track</div><div class="ey-sub">Hancom Innostream</div><div class="ey-subitem"><span class="ey-subitem-mark">└</span>Completed NVIDIA Isaac for Accelerated Robotics <span class="ey-subitem-org">· NVIDIA · Dec 2026</span> <span class="ey-links"><a href="{{ '/assets/certs/nvidia-isaac-accelerated-robotics.pdf' | relative_url }}" target="_blank" rel="noopener">Certificate</a></span></div></div></div>
 <div class="ey-item"><div class="ey-date">Apr 2026 – Jun 2026</div><div class="ey-body"><div class="ey-title">H-Mobility Class: Autonomous Driving Perception Track</div><div class="ey-sub">Hyundai NGV</div></div></div>
 <div class="ey-item"><div class="ey-date">Sep 2022 – Dec 2022</div><div class="ey-body"><div class="ey-title">KT AI+X Leading Talent Program</div><div class="ey-sub">KT · Sangmyung University</div></div></div>
 </div>
